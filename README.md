@@ -23,6 +23,9 @@ Tech Stack
 - CSS (Bootstrap 5)  
 - JavaScript  
 
+ScreenShot Image <img width="1809" height="948" alt="rock-paper-scissor_game" src="https://github.com/user-attachments/assets/3b454388-3410-4fb5-8303-cbaa816672ea" />
+
+
 How to Run Locally?
 1. Clone the repository and Open `index.html` in a browser (or run with Live Server):  
 ```bash
